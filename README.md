@@ -1,5 +1,7 @@
 # 🍔 Fazenda Burger
 
+🌐 **Acesse o projeto online:** [Fazenda Burger](https://rayronferreira.github.io/Fazenda-Burger/)
+
 Projeto de uma landing page para uma hamburgueria fictícia, desenvolvido para praticar e demonstrar conhecimentos em desenvolvimento web.
 
 ## 📌 Sobre o projeto
